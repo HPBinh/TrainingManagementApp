@@ -1,0 +1,10 @@
+{
+  "description": "Streamline access to corporate learning resources with a user-friendly login interface designed for EduCorp, enhancing employee engagement and support.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
